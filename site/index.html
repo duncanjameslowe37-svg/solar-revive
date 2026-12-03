@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Solar Service Log — job and PPM reporting for solar teams | Solar Revive</title>
+  <meta name="description" content="Solar Service Log is a job and PPM reporting app for solar engineers and O&amp;M teams, built by a working solar electrician. Record visits on site and download a client PDF. Solar servicing and fault finding also available in Worcestershire.">
+  <meta name="theme-color" content="#0A0A0A">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://solarrevive.co.uk/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Solar Service Log — job and PPM reporting for solar teams | Solar Revive">
+  <meta property="og:description" content="A job and PPM reporting app for solar engineers and O&amp;M teams. Record visits on site and download a client PDF. Built by a working solar electrician.">
+  <meta property="og:url" content="https://solarrevive.co.uk/">
+  <meta property="og:image" content="https://solarrevive.co.uk/images/app/jobs-list-1280.png">
+  <meta property="og:image:width" content="2560">
+  <meta property="og:image:height" content="1600">
+  <meta property="og:image:alt" content="Solar Service Log jobs list, showing sample jobs and their status">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Solar Service Log — job and PPM reporting for solar teams | Solar Revive">
+  <meta name="twitter:description" content="A job and PPM reporting app for solar engineers and O&amp;M teams. Record visits on site and download a client PDF. Built by a working solar electrician.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,450;1,9..144,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261122holiday">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ElectricalService",
+    "@id": "https://solarrevive.co.uk/#business",
+    "name": "Solar Revive",
+    "description": "Servicing, fault finding and remedial work on existing solar PV. Independent PV snagging for new installs. Drone visual checks of inaccessible roofs. Coverage: Worcestershire, including Worcester, Droitwich Spa, Bromsgrove, Kidderminster, Stourport-on-Severn, Malvern, Evesham, Pershore, Redditch, Upton-upon-Severn and Tenbury Wells.",
+    "url": "https://solarrevive.co.uk/",
+    "logo": "https://solarrevive.co.uk/logo.svg",
+    "image": "https://solarrevive.co.uk/images/work/roof-array-1.jpg",
+    "email": "solarrevive@outlook.com",
+    "telephone": "+447988070768",
+    "priceRange": "£180+",
+    "areaServed": [
+      { "@type": "AdministrativeArea", "name": "Worcestershire" },
+      { "@type": "City", "name": "Worcester" },
+      { "@type": "City", "name": "Droitwich Spa" },
+      { "@type": "City", "name": "Bromsgrove" },
+      { "@type": "City", "name": "Kidderminster" },
+      { "@type": "City", "name": "Stourport-on-Severn" },
+      { "@type": "City", "name": "Malvern" },
+      { "@type": "City", "name": "Evesham" },
+      { "@type": "City", "name": "Pershore" },
+      { "@type": "City", "name": "Redditch" },
+      { "@type": "City", "name": "Upton-upon-Severn" },
+      { "@type": "City", "name": "Tenbury Wells" }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Duncan Lowe"
+    },
+    "knowsAbout": ["Solar Service Log", "Solar PV servicing", "Solar fault finding", "Remedial solar work", "Drone roof inspection", "Independent PV snagging"],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+447988070768",
+      "email": "solarrevive@outlook.com",
+      "contactType": "customer service",
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "Worcestershire" },
+        { "@type": "City", "name": "Worcester" },
+        { "@type": "City", "name": "Droitwich Spa" },
+        { "@type": "City", "name": "Bromsgrove" },
+        { "@type": "City", "name": "Kidderminster" },
+        { "@type": "City", "name": "Stourport-on-Severn" },
+        { "@type": "City", "name": "Malvern" },
+        { "@type": "City", "name": "Evesham" },
+        { "@type": "City", "name": "Pershore" },
+        { "@type": "City", "name": "Redditch" },
+        { "@type": "City", "name": "Upton-upon-Severn" },
+        { "@type": "City", "name": "Tenbury Wells" }
+      ],
+      "availableLanguage": "en-GB"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solar PV servicing" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solar PV fault finding" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Solar PV remedial work" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Drone roof inspection" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Independent PV snagging" }, "price": "220", "priceCurrency": "GBP" }
+      ]
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you fit new solar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We do not sell or install new systems. We service, diagnose and repair systems already installed — and we offer independent snagging on someone else’s new install."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is independent PV snagging?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A fixed-fee second opinion on a new domestic install (£220): inverter and string checks, drone roof evidence where needed, and a written punch-list with photos you can send to the installer before final payment or while the defects window is open. Remedials are optional and quoted separately. Commercial snagging £850 up to 2 inverters, then +£150 per additional inverter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Worcestershire only?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We cover Worcestershire, including Worcester, Droitwich Spa, Bromsgrove, Kidderminster, Stourport-on-Severn, Malvern, Evesham, Pershore, Redditch, Upton-upon-Severn and Tenbury Wells."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The original installer has gone, or will not come back.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That is typical work. We pick up existing systems when the original installer has gone or will not return."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "The roof is too high or too steep.",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A drone visual check comes first, so we are not on a roof that is not safe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you take commercial work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — across Worcestershire, including commercial, farm and larger systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I have ready when I call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inverter make if known, your town, and what is wrong — fault light, dropped generation, or damaged modules."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you need to get on the roof every time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not always. Some faults are diagnosed from the inverter and generation data. If the roof is not safe, a drone visual check comes first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When do I get my report?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Domestic customers pay on completion. Commercial and working farm customers pay within 14 days of the invoice date. Utility-scale customers pay on the terms in the quote or purchase order, within 30 days. Your written report is sent once the invoice is paid in full. If you raise a genuine problem with our work, we will not hold back the report over the amount in dispute. If we find anything unsafe, we tell you straight away on the day and make it safe where we can, whatever the payment situation. See our terms."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Solar Service Log",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web browser",
+  "url": "https://shiny-quiche-br2c.here.now/",
+  "description": "A job and PPM reporting app for solar engineers and O&M teams. Record jobs and visits on site, complete PPM checklists, log defects and download a branded client PDF.",
+  "author": { "@type": "Person", "name": "Duncan Lowe" },
+  "creator": { "@type": "Organization", "name": "Solar Revive", "url": "https://solarrevive.co.uk/" }
+}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="holiday-banner" role="status">
+    <p>Solar Revive is taking a break until January 2027. Enquiries will reopen then. Thank you for your patience.</p>
+  </div>
+
+
+    <div class="header-inner">
+      <a class="wordmark" href="#app" aria-label="Solar Revive, home">
+        <img class="mark" src="logo.svg" width="72" height="72" alt="">
+        <span class="wordmark-text">
+          <span class="wordmark-solar">Solar</span>
+          <span class="wordmark-revive">Revive</span>
+        </span>
+      </a>
+      <div class="header-tools">
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#app">The app</a>
+          <a href="#engineer">Services</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="btn btn-primary header-call" href="tel:07988070768" aria-label="Call 07988 070768">Call <span class="call-num">07988 070768</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero app-hero" id="app" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="glow" cx="82%" cy="88%" r="52%">
+              <stop offset="0%" stop-color="#1B5E3B" stop-opacity="0.55"/>
+              <stop offset="42%" stop-color="#1B5E3B" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#0A0A0A" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#111111"/>
+              <stop offset="100%" stop-color="#0A0A0A"/>
+            </linearGradient>
+          </defs>
+          <rect width="1200" height="800" fill="url(#haze)"/>
+          <circle cx="1020" cy="780" r="380" fill="url(#glow)"/>
+          <g class="hero-grid" fill="none" stroke="#1B5E3B" stroke-linecap="square" opacity="0.28">
+            <path d="M760 520h88v88H760z" stroke-width="1.4"/>
+            <path d="M856 520h88v88H856z" stroke-width="1.4"/>
+            <path d="M952 520h88v88H952z" stroke-width="1.4"/>
+            <path d="M760 616h88v88H760z" stroke-width="1.4"/>
+            <path d="M856 616h88v88H856z" stroke-width="1.4"/>
+            <path d="M952 616h88v88H952z" stroke-width="1.4"/>
+            <path d="M1020 430 A 170 170 0 0 1 1165 575" stroke-width="3.2" stroke="#3A9B64" opacity="0.7"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="app-hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Solar Service Log</p>
+          <h1 id="hero-title">The job and visit log for solar engineers.</h1>
+          <p class="hero-sub">A job and PPM reporting app for solar service and O&amp;M teams. Record jobs and visits on site, tick the checklist, and download a branded client PDF — without retyping job sheets later.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://shiny-quiche-br2c.here.now/" target="_blank" rel="noopener noreferrer">Open the app</a>
+            <a class="btn btn-ghost btn-lg" href="#features">See how it works</a>
+          </div>
+          <p class="hero-trust">Built by a working solar electrician · Many years in O&amp;M of utility-scale solar farms</p>
+        </div>
+        <div class="app-hero-shots" aria-hidden="false">
+          <figure class="phone-frame phone-frame-primary">
+            <img src="/images/app/jobs-list-390.png" width="390" height="844" alt="Solar Service Log jobs list, showing sample jobs and their status">
+          </figure>
+          <figure class="phone-frame phone-frame-secondary">
+            <img src="/images/app/job-detail-390.png" width="390" height="844" alt="A sample job in Solar Service Log, with a quarterly PPM visit, findings, and buttons to open the report or download a PDF">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">The app</p>
+          <h2 id="features-title">What it does</h2>
+          <p>Built for solar engineers and O&amp;M technicians who need a clear record of the job, the visit and the report that goes back to the client.</p>
+        </div>
+        <ul class="app-features">
+          <li>
+            <h3>Jobs and visits</h3>
+            <p>Log the customer, site and job status. Record each visit with findings, work done, parts and follow-up. Visit types include PPM, fault finding, remedial work, service, drone checks and independent post-install snagging.</p>
+          </li>
+          <li>
+            <h3>PPM checklists</h3>
+            <p>Monthly, quarterly, bi-annual or annual tick lists. Mark each task OK, Defect or N/A, add a comment, and attach photos.</p>
+          </li>
+          <li>
+            <h3>Defects and remarks</h3>
+            <p>Defects are listed on the visit and linked automatically when you mark a task as a defect.</p>
+          </li>
+          <li>
+            <h3>Client PDF reports</h3>
+            <p>Download a branded report for the client, with the checklist, photos, defects and remarks.</p>
+          </li>
+          <li>
+            <h3>Inverter fault codes</h3>
+            <p>A searchable, plain-English field reference for SMA, SolarEdge, Fronius, Enphase, Huawei and GivEnergy. Manufacturer manuals always override this starter reference.</p>
+          </li>
+          <li>
+            <h3>One device or a whole team</h3>
+            <p>Use it locally, with data kept on that device, or as a company: the office assigns jobs and engineers only see the work assigned to them.</p>
+          </li>
+        </ul>
+        <p class="app-photo-note">Photos stay on the phone for now and are included in the PDF from that device.</p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="app-shots" aria-labelledby="shots-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">A look inside</p>
+          <h2 id="shots-title">Jobs, visits and the checklist</h2>
+          <p>Sample jobs are shown below.</p>
+        </div>
+        <ul class="app-shot-row">
+          <li>
+            <figure class="phone-frame">
+              <img src="/images/app/jobs-list-390.png" width="390" height="844" alt="Solar Service Log jobs list, showing sample jobs and their status">
+            </figure>
+            <p>Jobs list</p>
+          </li>
+          <li>
+            <figure class="phone-frame">
+              <img src="/images/app/job-detail-390.png" width="390" height="844" alt="A sample job in Solar Service Log, with a quarterly PPM visit, findings, and buttons to open the report or download a PDF">
+            </figure>
+            <p>Visit record</p>
+          </li>
+          <li>
+            <figure class="phone-frame">
+              <img src="/images/app/checklist-390.png" width="390" height="844" alt="A Solar Service Log quarterly checklist for solar modules, with OK and defect ticks and a comment">
+            </figure>
+            <p>PPM checklist</p>
+          </li>
+          <li>
+            <figure class="phone-frame">
+              <img src="/images/app/inverter-codes-390.png" width="390" height="844" alt="Solar Service Log inverter fault-code reference for SMA, with plain-English descriptions">
+            </figure>
+            <p>Inverter codes</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="built-by" aria-labelledby="built-by-title">
+      <div class="wrap built-by-grid">
+        <div>
+          <p class="kicker">Why this app exists</p>
+          <h2 id="built-by-title">Built by a working solar electrician</h2>
+          <p>Solar Service Log is built by Duncan Lowe of Solar Revive, a qualified electrician specialising in solar, with many years maintaining and managing utility-scale solar farms — covering operations and maintenance and asset management.</p>
+          <p>The checklists and reports are written for the work actually done on site, then used on real solar service visits.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://shiny-quiche-br2c.here.now/" target="_blank" rel="noopener noreferrer">Open the app</a>
+          </div>
+        </div>
+        <div class="built-by-mark" aria-hidden="true">
+          <img src="/images/app/logo-ss.svg" width="192" height="192" alt="">
+        </div>
+      </div>
+    </section>
+
+    <section class="service-intro" id="engineer" aria-labelledby="engineer-title">
+      <div class="wrap">
+        <p class="eyebrow">Solar Revive</p>
+        <h2 id="engineer-title">Need a solar engineer in Worcestershire?</h2>
+        <p class="hero-sub">Work on existing solar PV — servicing, diagnosis and repair. Independent snagging for new installs before you settle the final bill. Qualified electrician specialising in solar. Drone visual checks for roofs you cannot safely get on.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="tel:07988070768">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.67 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.32 1.84.54 2.8.67A2 2 0 0 1 22 16.92z"/></svg>
+            Call 07988 070768
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://wa.me/447988070768?text=Hi%2C%20I%27m%20enquiring%20about%20solar%20servicing." rel="noopener noreferrer">WhatsApp</a>
+        </div>
+        <p class="hero-trust">Qualified electrician specialising in solar · Covering Worcestershire</p>
+      </div>
+    </section>
+
+    <section class="towns-strip" aria-labelledby="towns-title">
+      <div class="wrap">
+        <h2 id="towns-title" class="visually-hidden">Towns covered</h2>
+        <p class="towns-kicker">Covering Worcestershire</p>
+        <ul class="town-list">
+          <li>Worcester</li>
+          <li>Droitwich Spa</li>
+          <li>Bromsgrove</li>
+          <li>Kidderminster</li>
+          <li>Stourport-on-Severn</li>
+          <li>Malvern</li>
+          <li>Evesham</li>
+          <li>Pershore</li>
+          <li>Redditch</li>
+          <li>Upton-upon-Severn</li>
+          <li>Tenbury Wells</li>
+        </ul>
+      </div>
+    </section>
+
+
+
+
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">How it works</p>
+          <h2 id="how-title">Call, inspect, then quote the repair</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <div>
+              <h3>Call or WhatsApp</h3>
+              <p>The fastest start. If you have them: inverter make, your town, and what is wrong.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div>
+              <h3>Inspection</h3>
+              <p>On site. Drone visual check first if the roof is not safe to get on.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div>
+              <h3>Fault found, quote, remedial work</h3>
+              <p>You get the diagnosis and a quote before any repair starts.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Services</p>
+          <h2 id="services-title">Work on the system you already have</h2>
+          <p>Not a new-install sales company.</p>
+        </div>
+        <ul class="service-list">
+          <li id="servicing">
+            <h3>Solar PV servicing: homes, commercial and farm</h3>
+            <p>A health check and servicing visit for solar PV that is already installed, whoever fitted it. Worth booking if the system has not been looked at since it went in, or the original installer has gone or will not come back. FLIR thermal imaging is included in every annual service, and can also be booked on its own as a standalone thermal inspection (quoted).</p>
+            <p><strong>Domestic £220</strong>. Commercial £850 up to 2 inverters, then +£150 per additional inverter. Farm systems at commercial rates; utility-scale solar farms priced on request.</p>
+            <p class="card-link"><a href="/commercial-solar-servicing/">Commercial solar servicing</a> <a href="/farm-solar-servicing/">Farm solar servicing</a></p>
+          </li>
+          <li id="fault-finding">
+            <h3>Fault finding and inverter faults</h3>
+            <p>Fault lights, dropped generation, inverter errors and damaged modules. Some faults can be traced from the inverter and generation data; others need string tests on site, such as insulation resistance (Riso) faults. You get the diagnosis and a quote for the repair before any work starts.</p>
+            <p><strong>Domestic diagnostic £180</strong> per half day. <strong>Commercial diagnostic £650</strong> per half day.</p>
+            <p class="card-link"><a href="/solar-fault-finding-inverter-repair/">Solar fault finding and inverter faults</a></p>
+          </li>
+          <li id="remedial">
+            <h3>Remedial work</h3>
+            <p>Repairs once the fault is known, such as a damaged module or a fault found on a string test. Quoted as and when, after diagnosis, and you approve the price before repair starts.</p>
+            <p class="card-link"><a href="/solar-fault-finding-inverter-repair/">How fault finding works</a></p>
+          </li>
+          <li id="drone">
+            <h3>Drone inspections</h3>
+            <p>Drone visual checks for roofs that are too high, too steep or otherwise not safe to get on. The drone goes up first, so nobody climbs onto a roof that is not safe. It is a visual check only, not a structural roof survey. Included where needed in a visit.</p>
+            <p class="card-link"><a href="/drone-solar-inspection/">Drone solar inspections</a></p>
+          </li>
+        </ul>
+
+        <aside class="offer-card" id="snagging" aria-labelledby="snagging-title">
+          <p class="offer-kicker">Featured offer</p>
+          <h3 id="snagging-title">Independent PV snagging</h3>
+          <p class="offer-lead">A clear second opinion on a new solar install — so you know what to send back to the installer before you pay the last instalment or the defects window closes.</p>
+          <ul class="offer-includes">
+            <li>Inverter and string checks</li>
+            <li>Drone roof evidence where needed</li>
+            <li>Written punch-list with photos you can pass to the installer</li>
+          </ul>
+          <p class="offer-price"><strong>Domestic £220</strong> fixed fee. Commercial £850 up to 2 inverters, then +£150 per additional inverter.</p>
+          <p class="offer-note">Remedial work is optional and quoted separately — you can take the punch-list back to your original installer.</p>
+          <p class="offer-note">This is an independent inspection for you, not MCS sign-off of the install.</p>
+          <div class="offer-actions">
+            <a class="btn btn-primary" href="tel:07988070768">Call about snagging</a>
+            <a class="btn btn-ghost" href="https://wa.me/447988070768?text=Hi%2C%20I%27m%20enquiring%20about%20solar%20servicing." rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-ghost" href="/independent-pv-snagging/">How snagging works</a>
+          </div>
+        </aside>
+
+        <p class="experience">Domestic, commercial and utility-scale experience.</p>
+        <p class="experience-detail">Many years maintaining and managing utility-scale solar farms, covering operations and maintenance and asset management.</p>
+      </div>
+    </section>
+
+    <section class="section" id="who" aria-labelledby="who-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Who it is for</p>
+          <h2 id="who-title">Existing arrays, in-county</h2>
+        </div>
+        <div class="audience">
+          <article>
+            <h3>Homes</h3>
+            <p>Existing arrays that need servicing, a fault found, or remedial work — and new installs that need an independent snag before final payment.</p>
+          </article>
+          <article>
+            <h3>Commercial, farm and larger</h3>
+            <p>Existing commercial, farm and larger arrays across Worcestershire — plus independent snagging on someone else’s new commercial install (we do not sell or fit systems).</p>
+            <p class="card-link"><a href="/commercial-solar-servicing/">Commercial solar servicing</a> <a href="/farm-solar-servicing/">Farm solar servicing</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="areas" aria-labelledby="areas-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Coverage</p>
+          <h2 id="areas-title">Areas we cover</h2>
+          <p>Solar servicing, fault finding and snagging across Worcestershire, including:</p>
+        </div>
+        <ul class="area-chips">
+          <li id="area-worcester">Worcester</li>
+          <li id="area-droitwich-spa">Droitwich Spa</li>
+          <li id="area-bromsgrove">Bromsgrove</li>
+          <li id="area-kidderminster">Kidderminster</li>
+          <li id="area-stourport-on-severn">Stourport-on-Severn</li>
+          <li id="area-malvern">Malvern</li>
+          <li id="area-evesham">Evesham</li>
+          <li id="area-pershore">Pershore</li>
+          <li id="area-redditch">Redditch</li>
+          <li id="area-upton-upon-severn">Upton-upon-Severn</li>
+          <li id="area-tenbury-wells">Tenbury Wells</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Work</p>
+          <h2 id="work-title">Recent jobs</h2>
+          <p>Commercial rooftop arrays, string tests and thermal checks from recent service visits.</p>
+        </div>
+        <div class="work-grid" aria-label="Recent job photos">
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/roof-metal-1-480.webp 480w, images/work/roof-metal-1-800.webp 800w, images/work/roof-metal-1.webp 1280w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/roof-metal-1.jpg" srcset="images/work/roof-metal-1-480.jpg 480w, images/work/roof-metal-1-800.jpg 800w, images/work/roof-metal-1.jpg 1280w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Large commercial solar array across a metal industrial roof under blue sky" width="1280" height="960" loading="lazy">
+            </picture>
+            <figcaption>Commercial rooftop array</figcaption>
+          </figure>
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/roof-array-1-480.webp 480w, images/work/roof-array-1-800.webp 800w, images/work/roof-array-1.webp 1600w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/roof-array-1.jpg" srcset="images/work/roof-array-1-480.jpg 480w, images/work/roof-array-1-800.jpg 800w, images/work/roof-array-1.jpg 1600w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Solar array on a dark tiled roof, photographed from above" width="1600" height="900" loading="lazy">
+            </picture>
+            <figcaption>Rooftop array — elevated view</figcaption>
+          </figure>
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/inverters-solis-480.webp 480w, images/work/inverters-solis-800.webp 800w, images/work/inverters-solis.webp 1280w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/inverters-solis.jpg" srcset="images/work/inverters-solis-480.jpg 480w, images/work/inverters-solis-800.jpg 800w, images/work/inverters-solis.jpg 1280w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Twin Solis solar inverters on a wall with yellow isolators and neat cable tray" width="1280" height="960" loading="lazy">
+            </picture>
+            <figcaption>Twin inverters and isolators</figcaption>
+          </figure>
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/monitor-generating-480.webp 480w, images/work/monitor-generating-800.webp 800w, images/work/monitor-generating.webp 1200w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/monitor-generating.jpg" srcset="images/work/monitor-generating-480.jpg 480w, images/work/monitor-generating-800.jpg 800w, images/work/monitor-generating.jpg 1200w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Solar monitoring screen showing Status Generating and live power output" width="1200" height="900" loading="lazy">
+            </picture>
+            <figcaption>System generating — live monitor</figcaption>
+          </figure>
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/flir-inspection-480.webp 480w, images/work/flir-inspection-800.webp 800w, images/work/flir-inspection.webp 1280w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/flir-inspection.jpg" srcset="images/work/flir-inspection-480.jpg 480w, images/work/flir-inspection-800.jpg 800w, images/work/flir-inspection.jpg 1280w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Handheld thermal camera inspecting an open isolator enclosure during a service visit" width="1280" height="1707" loading="lazy">
+            </picture>
+            <figcaption>Thermal inspection</figcaption>
+          </figure>
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/roof-overhead-1-480.webp 480w, images/work/roof-overhead-1-800.webp 800w, images/work/roof-overhead-1.webp 1600w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/roof-overhead-1.jpg" srcset="images/work/roof-overhead-1-480.jpg 480w, images/work/roof-overhead-1-800.jpg 800w, images/work/roof-overhead-1.jpg 1600w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Overhead drone view of commercial solar arrays on an industrial metal roof" width="1600" height="738" loading="lazy">
+            </picture>
+            <figcaption>Commercial array — drone overview</figcaption>
+          </figure>
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/module-damage-1-480.webp 480w, images/work/module-damage-1-800.webp 800w, images/work/module-damage-1.webp 1600w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/module-damage-1.jpg" srcset="images/work/module-damage-1-480.jpg 480w, images/work/module-damage-1-800.jpg 800w, images/work/module-damage-1.jpg 1600w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Cracked solar module glass with impact damage on a metal roof array" width="1600" height="900" loading="lazy">
+            </picture>
+            <figcaption>Damaged module — remedial</figcaption>
+          </figure>
+          <figure class="work-frame work-frame--photo">
+            <picture>
+              <source type="image/webp" srcset="images/work/riso-test-1-480.webp 480w, images/work/riso-test-1-800.webp 800w, images/work/riso-test-1.webp 900w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw">
+              <img src="images/work/riso-test-1.jpg" srcset="images/work/riso-test-1-480.jpg 480w, images/work/riso-test-1-800.jpg 800w, images/work/riso-test-1.jpg 900w" sizes="(min-width: 1000px) 330px, (min-width: 720px) 33vw, 50vw" alt="Seaward PV150 plus string tester showing failed insulation resistance Riso below 0.05 megohm" width="900" height="1200" loading="lazy">
+            </picture>
+            <figcaption>String test — Riso fault</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">FAQ</p>
+          <h2 id="faq-title">Common questions</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Do you fit new solar?</summary>
+            <p>No. We do not sell or install new systems. We service, diagnose and repair systems already installed — and we offer independent snagging on someone else’s new install.</p>
+          </details>
+          <details>
+            <summary>What is independent PV snagging?</summary>
+            <p>A <a href="/independent-pv-snagging/">fixed-fee second opinion</a> on a new domestic install (£220): inverter and string checks, drone roof evidence where needed, and a written punch-list with photos you can send to the installer before final payment or while the defects window is open. Remedials are optional and quoted separately. Commercial snagging £850 up to 2 inverters, then +£150 per additional inverter.</p>
+          </details>
+          <details>
+            <summary>Worcestershire only?</summary>
+            <p>Yes. We cover Worcestershire, including Worcester, Droitwich Spa, Bromsgrove, Kidderminster, Stourport-on-Severn, Malvern, Evesham, Pershore, Redditch, Upton-upon-Severn and Tenbury Wells.</p>
+          </details>
+          <details>
+            <summary>The original installer has gone, or will not come back.</summary>
+            <p>That is typical work. We pick up existing systems when the original installer has gone or will not return.</p>
+          </details>
+          <details>
+            <summary>The roof is too high or too steep.</summary>
+            <p>A <a href="/drone-solar-inspection/">drone visual check</a> comes first, so we are not on a roof that is not safe.</p>
+          </details>
+          <details>
+            <summary>Do you take commercial work?</summary>
+            <p>Yes — across Worcestershire, including <a href="/commercial-solar-servicing/">commercial</a>, <a href="/farm-solar-servicing/">farm</a> and larger systems.</p>
+          </details>
+          <details>
+            <summary>What should I have ready when I call?</summary>
+            <p>Inverter make if known, your town, and what is wrong — fault light, dropped generation, or damaged modules.</p>
+          </details>
+          <details>
+            <summary>Do you need to get on the roof every time?</summary>
+            <p>Not always. Some faults are diagnosed from the inverter and generation data. If the roof is not safe, a drone visual check comes first.</p>
+          </details>
+          <details>
+            <summary>When do I get my report?</summary>
+            <p>Domestic customers pay on completion. Commercial and working farm customers pay within 14 days of the invoice date. Utility-scale customers pay on the terms in the quote or purchase order, within 30 days. Your written report is sent once the invoice is paid in full. If you raise a genuine problem with our work, we will not hold back the report over the amount in dispute. If we find anything unsafe, we tell you straight away on the day and make it safe where we can, whatever the payment situation. See our <a href="/terms.html">terms</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2 id="contact-title">Call to get it looked at</h2>
+          <p class="fastest">The <strong>fastest route is to call</strong>.</p>
+          <a class="phone-block" href="tel:07988070768">
+            <span class="label">Mobile</span>
+            <span class="num">07988 070768</span>
+          </a>
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="tel:07988070768">Call now</a>
+            <a class="btn btn-ghost btn-lg" href="https://wa.me/447988070768?text=Hi%2C%20I%27m%20enquiring%20about%20solar%20servicing." rel="noopener noreferrer">WhatsApp</a>
+            <a class="btn btn-ghost btn-lg" href="mailto:solarrevive@outlook.com">Email</a>
+          </div>
+          <p class="contact-meta"><a href="mailto:solarrevive@outlook.com">solarrevive@outlook.com</a> · <a href="https://share.google/FfUO1TZo1ERWi6Sor" target="_blank" rel="noopener">Find us on Google</a></p>
+        </div>
+
+        <!-- Holiday pause (22 Nov 2026): original contact form is saved at
+             /workspace/solar-revive-holiday-draft-originals/index.html
+             and in /workspace/solar-revive-golive-backup-2026-11-22.tar.gz.
+             Restore that index.html to reopen the form. -->
+        <div class="form-card holiday-form-note" role="status">
+          <h3>Enquiries reopen in January 2027</h3>
+          <p>The contact form is closed while Solar Revive takes a break. Please check back in January 2027. Thank you for your patience.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Solar Revive <span>·</span> Worcestershire</p>
+      <nav class="footer-nav" aria-label="Services">
+        <p class="footer-heading">Services</p>
+        <ul>
+          <li><a href="/commercial-solar-servicing/">Commercial solar servicing</a></li>
+          <li><a href="/farm-solar-servicing/">Farm solar servicing</a></li>
+          <li><a href="/solar-fault-finding-inverter-repair/">Fault finding and inverter faults</a></li>
+          <li><a href="/independent-pv-snagging/">Independent PV snagging</a></li>
+          <li><a href="/drone-solar-inspection/">Drone solar inspections</a></li>
+        </ul>
+      </nav>
+      <p class="footer-coverage">Covering Worcestershire, including Worcester, Droitwich Spa, Bromsgrove, Kidderminster, Stourport-on-Severn, Malvern, Evesham, Pershore, Redditch, Upton-upon-Severn and Tenbury Wells.</p>
+      <p class="footer-links">
+        <a href="tel:07988070768">07988 070768</a>
+        <a href="mailto:solarrevive@outlook.com">solarrevive@outlook.com</a>
+        <a href="https://wa.me/447988070768?text=Hi%2C%20I%27m%20enquiring%20about%20solar%20servicing." rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://share.google/FfUO1TZo1ERWi6Sor" target="_blank" rel="noopener">Find us on Google</a>
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+      </p>
+      <details class="footer-quals" id="qualifications">
+        <summary>Qualifications</summary>
+        <ul>
+          <li>ECS Gold Card — available on request</li>
+          <li>City &amp; Guilds 2391 (Inspection &amp; Testing) — available on request</li>
+          <li>Enhanced DBS check — available on request</li>
+        </ul>
+      </details>
+    </div>
+  </footer>
+
+  <div class="bottom-bar" role="navigation" aria-label="Quick contact">
+    <a class="btn btn-primary" href="tel:07988070768">Call 07988 070768</a>
+    <a class="btn btn-ghost" href="https://wa.me/447988070768?text=Hi%2C%20I%27m%20enquiring%20about%20solar%20servicing." rel="noopener noreferrer">WhatsApp</a>
+  </div>
+
+</body>
+</html>

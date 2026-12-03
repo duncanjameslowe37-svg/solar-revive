@@ -1,0 +1,33 @@
+{
+  "collections": {
+    "enquiries": {
+      "fields": {
+        "name": {
+          "type": "string",
+          "required": true,
+          "maxLength": 80,
+          "trim": true
+        },
+        "contact": {
+          "type": "string",
+          "required": true,
+          "maxLength": 120,
+          "trim": true
+        },
+        "issue": {
+          "type": "string",
+          "required": true,
+          "maxLength": 2000,
+          "trim": true
+        }
+      },
+      "access": {
+        "read": "owner",
+        "insert": "public",
+        "update": "owner",
+        "delete": "owner"
+      },
+      "rateLimit": "10/hour/ip"
+    }
+  }
+}
