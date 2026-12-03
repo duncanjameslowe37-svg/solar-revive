@@ -1,8 +1,9 @@
 {
   "publishes": {
     "divine-island-ndvy": {
-      "versionId": "01M825WGJDEN4XAADGJPPA8C17",
-      "path": "/home/runner/work/solar-revive/solar-revive/site"
+      "versionId": "01M8XWNVVWMDNGYZYZMD0ZF56R",
+      "path": "/home/runner/work/solar-revive/solar-revive/site",
+      "siteUrl": "https://divine-island-ndvy.here.now/"
     }
   }
 }
