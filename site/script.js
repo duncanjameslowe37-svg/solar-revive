@@ -6,7 +6,7 @@
   var btn = form.querySelector('button[type="submit"]');
   var contactInput = form.elements.namedItem("contact");
   var contactErrorEl = document.getElementById("contact-error");
-  var CONTACT_MSG = "Please enter a phone number or email address so Duncan can get back to you.";
+  var CONTACT_MSG = "Please enter a phone number or email address so we can get back to you.";
 
   function setStatus(msg, isError) {
     if (!statusEl) return;
