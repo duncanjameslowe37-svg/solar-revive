@@ -1765,3 +1765,23 @@ textarea {
 .holiday-form-note p {
   color: var(--cream);
 }
+
+/* Short "coming soon" app note on the home page (9 Dec 2026) */
+.app-soon-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.app-soon-shot {
+  width: 96px;
+  height: 120px;
+  object-fit: cover;
+  object-position: top;
+  flex: none;
+  border-radius: 14px;
+  border: 1px solid rgba(58, 155, 100, 0.5);
+}
+@media (min-width: 720px) {
+  .app-soon-shot { width: 130px; height: 150px; }
+}
