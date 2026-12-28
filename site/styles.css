@@ -1632,6 +1632,7 @@ textarea {
   border-top: 1px solid var(--line-dark);
 }
 
+.service-intro h1,
 .service-intro h2 {
   font-size: clamp(1.65rem, 5.2vw, 2.55rem);
   color: var(--heading);
